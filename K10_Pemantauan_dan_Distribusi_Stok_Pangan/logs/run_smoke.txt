@@ -1,0 +1,121 @@
+
+=== K10 - Pemantauan & Distribusi Stok Pangan ===
+1. Muat dataset CSV
+2. Tampilkan semua data
+3. Tampilkan detail (cari by ID)
+4. Tambah record (CRUD)
+5. Ubah record (CRUD)
+6. Hapus record (CRUD)
+7. Undo aksi terakhir (Stack)
+8. Hitung skor & ranking
+9. Cari record by ID (Linear Search)
+10. Simpan hasil ranking ke file
+11. Laporan ringkas
+0. Keluar
+Pilih: Path CSV [data/dataset_synthetic.csv]: Load selesai: 30 record dimuat, 0 baris gagal parse.
+Total node di list: 30
+
+=== K10 - Pemantauan & Distribusi Stok Pangan ===
+1. Muat dataset CSV
+2. Tampilkan semua data
+3. Tampilkan detail (cari by ID)
+4. Tambah record (CRUD)
+5. Ubah record (CRUD)
+6. Hapus record (CRUD)
+7. Undo aksi terakhir (Stack)
+8. Hitung skor & ranking
+9. Cari record by ID (Linear Search)
+10. Simpan hasil ranking ke file
+11. Laporan ringkas
+0. Keluar
+Pilih: 
+-- Ranking Prioritas (VALID saja) --
+Rank ID       Nama                          M1      M2       S  Kategori          
+------------------------------------------------------------------------------------
+1    K10-004  Dapur Umum Anggrek         71.50  100.00   85.75  PRIORITAS TINGGI  
+2    K10-001  Pos Pangan Mawar          100.00   41.39   70.70  PRIORITAS SEDANG  
+3    K10-014  Dapur Umum Alamanda        56.78   76.07   66.43  PRIORITAS SEDANG  
+4    K10-022  Gudang Pangan Begonia      72.89   46.29   59.59  PRIORITAS SEDANG  
+5    K10-003  Lumbung Pangan Kenanga     97.40   17.40   57.40  PRIORITAS SEDANG  
+6    K10-024  Dapur Umum Krisan          37.84   75.68   56.76  PRIORITAS SEDANG  
+7    K10-027  Gudang Pangan Jasmine      44.82   61.66   53.24  PRIORITAS SEDANG  
+8    K10-026  Pos Pangan Heliconia       63.50   38.33   50.91  PRIORITAS SEDANG  
+9    K10-012  Gudang Pangan Asoka        91.56    5.76   48.66  PRIORITAS RENDAH  
+10   K10-019  Dapur Umum Azalea          67.29   25.41   46.35  PRIORITAS RENDAH  
+11   K10-023  Lumbung Pangan Aster       35.08   57.58   46.33  PRIORITAS RENDAH  
+12   K10-005  Titik Distribusi Cempa~    83.21    7.93   45.57  PRIORITAS RENDAH  
+13   K10-017  Gudang Pangan Tulip        58.63   28.34   43.49  PRIORITAS RENDAH  
+14   K10-009  Dapur Umum Seruni          64.88   20.00   42.44  PRIORITAS RENDAH  
+15   K10-011  Pos Pangan Bougenville     54.69   29.63   42.16  PRIORITAS RENDAH  
+16   K10-006  Pos Pangan Dahlia          51.64   29.22   40.43  PRIORITAS RENDAH  
+17   K10-018  Lumbung Pangan Lavender    42.58   37.10   39.84  PRIORITAS RENDAH  
+18   K10-010  Titik Distribusi Kambo~    46.15   33.52   39.83  PRIORITAS RENDAH  
+19   K10-020  Titik Distribusi Edelw~    51.93   25.86   38.89  PRIORITAS RENDAH  
+20   K10-028  Lumbung Pangan Lotus       60.53   11.78   36.15  PRIORITAS RENDAH  
+21   K10-007  Gudang Pangan Flamboyan    36.76   33.03   34.89  PRIORITAS RENDAH  
+22   K10-016  Pos Pangan Sakura          52.06   16.24   34.15  PRIORITAS RENDAH  
+23   K10-015  Titik Distribusi Garde~    43.37   24.40   33.89  PRIORITAS RENDAH  
+24   K10-029  Dapur Umum Magnolia        47.79   18.44   33.11  PRIORITAS RENDAH  
+25   K10-008  Lumbung Pangan Teratai     44.14   19.02   31.58  PRIORITAS RENDAH  
+26   K10-021  Pos Pangan Raflesia        48.65   10.08   29.36  PRIORITAS RENDAH  
+27   K10-013  Lumbung Pangan Kemuning    34.83   23.61   29.22  PRIORITAS RENDAH  
+28   K10-030  Titik Distribusi Zinnia    39.25   18.44   28.84  PRIORITAS RENDAH  
+29   K10-025  Titik Distribusi Anyel~    43.73   10.56   27.14  PRIORITAS RENDAH  
+30   K10-002  Gudang Pangan Melati        2.93    2.38    2.66  PRIORITAS RENDAH  
+Total VALID diranking: 30
+
+=== K10 - Pemantauan & Distribusi Stok Pangan ===
+1. Muat dataset CSV
+2. Tampilkan semua data
+3. Tampilkan detail (cari by ID)
+4. Tambah record (CRUD)
+5. Ubah record (CRUD)
+6. Hapus record (CRUD)
+7. Undo aksi terakhir (Stack)
+8. Hitung skor & ranking
+9. Cari record by ID (Linear Search)
+10. Simpan hasil ranking ke file
+11. Laporan ringkas
+0. Keluar
+Pilih: Path output [output/hasil_ranking.csv]: Hasil ranking disimpan ke: output/hasil_ranking.csv
+
+=== K10 - Pemantauan & Distribusi Stok Pangan ===
+1. Muat dataset CSV
+2. Tampilkan semua data
+3. Tampilkan detail (cari by ID)
+4. Tambah record (CRUD)
+5. Ubah record (CRUD)
+6. Hapus record (CRUD)
+7. Undo aksi terakhir (Stack)
+8. Hitung skor & ranking
+9. Cari record by ID (Linear Search)
+10. Simpan hasil ranking ke file
+11. Laporan ringkas
+0. Keluar
+Pilih: 
+-- Laporan Ringkas --
+Total record   : 30
+VALID          : 30
+DATA_INCOMPLETE: 0
+INVALID        : 0
+Ranked (VALID) : 30
+Top 3 prioritas:
+  1. K10-004 Dapur Umum Anggrek | S=85.75 | PRIORITAS TINGGI
+  2. K10-001 Pos Pangan Mawar | S=70.70 | PRIORITAS SEDANG
+  3. K10-014 Dapur Umum Alamanda | S=66.43 | PRIORITAS SEDANG
+Catatan: Skor adalah simulasi UAS berbasis data sintetis; bukan kebijakan resmi.
+
+=== K10 - Pemantauan & Distribusi Stok Pangan ===
+1. Muat dataset CSV
+2. Tampilkan semua data
+3. Tampilkan detail (cari by ID)
+4. Tambah record (CRUD)
+5. Ubah record (CRUD)
+6. Hapus record (CRUD)
+7. Undo aksi terakhir (Stack)
+8. Hitung skor & ranking
+9. Cari record by ID (Linear Search)
+10. Simpan hasil ranking ke file
+11. Laporan ringkas
+0. Keluar
+Pilih: Keluar. Semua memori dibebaskan.

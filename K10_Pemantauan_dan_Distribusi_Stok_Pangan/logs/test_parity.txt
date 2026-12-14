@@ -1,0 +1,30 @@
+[PASS] V1 skorStok=50
+[PASS] V1 skorRasio=50
+[PASS] V1 skorSisaHari
+[PASS] V1 skorDefisit=0
+[PASS] V1 skorPenerima
+[PASS] V1 skorUrgensi=50
+[PASS] V1 M1
+[PASS] V1 M2
+[PASS] V1 S formula
+[PASS] V2 skorStok=75
+[PASS] V2 skorRasio=75
+[PASS] V2 defisit 150 => 100
+[PASS] V2 penerima 200 => 100
+[PASS] V2 urgensi 4 => 100
+[PASS] V2 M2=100
+[PASS] V3 stok max => 0
+[PASS] V3 defisit 0 => 0
+[PASS] V3 urgensi 0 => 0
+[PASS] V4 stok 0 => 100
+[PASS] V4 defisit 100
+[PASS] V5 same S as V1
+[PASS] ranking size 5
+[PASS] rank1 V2
+[PASS] last V3
+[PASS] tie-break ID asc (V1 before V5)
+[PASS] max==min stok => 50
+[PASS] max==min penerima => 50
+[PASS] only VALID ranked
+=== SUMMARY ===
+PASS=28 FAIL=0

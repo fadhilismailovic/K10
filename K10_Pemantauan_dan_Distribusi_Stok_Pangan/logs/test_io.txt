@@ -1,0 +1,18 @@
+[PASS] load dataset ok
+[PASS] load 30 records
+[PASS] all 30 VALID
+[PASS] 0 DATA_INCOMPLETE
+[PASS] 0 INVALID
+[PASS] save ranking csv
+[PASS] reload saved csv ok
+[PASS] reload count 30
+[PASS] round-trip key fields match
+[PASS] missing file handled
+[PASS] preload before bad load
+[WARN] Baris 2 gagal parse, record dilewati.
+[PASS] bad parse file rejected (transactional)
+[PASS] existing data unchanged after bad load
+[PASS] skipped count 1
+[PASS] empty field => DATA_INCOMPLETE
+=== SUMMARY ===
+PASS=15 FAIL=0

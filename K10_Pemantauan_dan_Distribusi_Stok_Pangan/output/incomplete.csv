@@ -1,0 +1,2 @@
+id,nama,stok_kg,minimum_kg,sisa_hari,kebutuhan_kg,tersedia_kg,penerima_orang,urgensi_level,status,data_origin,seed
+X1,Inc,,10,10,10,10,10,1,VALID,SYNTHETIC,42

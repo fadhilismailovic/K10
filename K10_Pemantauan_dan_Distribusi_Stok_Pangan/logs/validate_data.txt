@@ -1,0 +1,15 @@
+rows=30
+valid=30 incomplete=0 invalid=0
+origin_SYNTHETIC=30 seed42=30
+dup_ids=0
+stok min=25.0000 max=498.2000 mean=293.0700 median=322.5500
+minimum min=45.4000 max=726.6000 mean=282.6467 median=254.1000
+sisa_hari min=2.0000 max=57.8000 mean=28.3300 median=31.4000
+kebutuhan min=20.8000 max=1075.3000 mean=324.2000 median=224.0500
+tersedia min=18.7000 max=452.3000 mean=161.2767 median=127.7000
+defisit min=0.0000 max=784.2000 mean=164.6800 median=98.9500
+rasio min=0.2500 max=4.0000 mean=1.1697 median=1.0728
+penerima min=22.0000 max=500.0000 mean=210.6333 median=177.0000
+urgensi min=0.0000 max=4.0000 mean=1.8333 median=2.0000
+bad_min=0 bad_neg=0 bad_urg_range=0 bad_tersedia_gt_stok=0
+urgency_dist: 0=3 1=9 2=11 3=4 4=3

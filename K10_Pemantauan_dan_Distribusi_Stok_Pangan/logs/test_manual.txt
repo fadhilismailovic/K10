@@ -1,0 +1,38 @@
+[PASS] empty list count=0
+[PASS] find on empty returns null
+[PASS] delete on empty returns false
+[PASS] single node count=1
+[PASS] find single node
+[PASS] update single node
+[PASS] update applied
+[PASS] many nodes count=4
+[PASS] delete head
+[PASS] count after delete head
+[PASS] delete middle
+[PASS] count after delete middle
+[PASS] delete tail/end
+[PASS] count after delete end
+[PASS] delete last remaining
+[PASS] list empty after delete all
+[PASS] duplicate check finds existing
+[PASS] ID not found returns null
+[PASS] stack empty initially
+[PASS] stack size 3
+[PASS] peek sees top (DELETE)
+[PASS] pop LIFO returns DELETE
+[PASS] pop LIFO returns UPDATE
+[PASS] pop LIFO returns ADD
+[PASS] stack empty after pops
+[PASS] pop on empty false
+[PASS] S1 scored (VALID)
+[PASS] S2 scored (VALID)
+[PASS] S3 not scored (DATA_INCOMPLETE)
+[PASS] S4 not scored (INVALID)
+[PASS] lower stock+larger deficit gives higher S
+[PASS] ranking contains only VALID scored
+[PASS] ranking[0] is S2 (higher priority)
+[PASS] linear search finds S2
+[PASS] linear search not found
+[PASS] max==min gives score 50
+=== SUMMARY ===
+PASS=36 FAIL=0

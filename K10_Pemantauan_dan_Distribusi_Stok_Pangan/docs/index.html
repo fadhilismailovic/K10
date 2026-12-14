@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>K10 - Pemantauan & Distribusi Stok Pangan (Demo)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>K10 — Pemantauan & Distribusi Stok Pangan</h1>
+    <p class="sub">Demo web statis (HTML/CSS/JS) untuk uji logika. Implementasi utama: C++17. Data sintetis (seed 42).</p>
+  </header>
+
+  <section class="panel controls">
+    <div class="row">
+      <button id="btnLoad">Muat data.json</button>
+      <button id="btnCalc">Hitung Skor & Ranking</button>
+      <button id="btnReset">Reset ke data awal</button>
+      <label>Cari ID: <input id="searchId" placeholder="K10-001" /></label>
+      <button id="btnSearch">Cari</button>
+    </div>
+    <div id="statusMsg" class="status">Siap. Klik "Muat data.json".</div>
+  </section>
+
+  <section class="panel">
+    <h2>Ringkas</h2>
+    <div id="summary" class="summary"></div>
+  </section>
+
+  <section class="panel">
+    <h2>Tambah / Ubah Record</h2>
+    <form id="formCrud" class="form">
+      <label>ID <input name="id" required /></label>
+      <label>Nama <input name="nama" required /></label>
+      <label>Stok (kg) <input name="stok" type="number" step="any" /></label>
+      <label>Minimum (kg) <input name="minimum" type="number" step="any" /></label>
+      <label>Sisa hari <input name="sisa_hari" type="number" step="any" /></label>
+      <label>Kebutuhan (kg) <input name="kebutuhan" type="number" step="any" /></label>
+      <label>Tersedia (kg) <input name="tersedia" type="number" step="any" /></label>
+      <label>Penerima (orang) <input name="penerima" type="number" step="1" /></label>
+      <label>Urgensi (0-4) <input name="urgensi_level" type="number" step="1" min="0" max="4" /></label>
+      <div class="row">
+        <button type="submit" id="btnSave">Simpan/Tambah</button>
+        <button type="button" id="btnDelete">Hapus by ID</button>
+        <button type="button" id="btnUndo">Undo (Stack)</button>
+      </div>
+      <p class="hint">Kosongkan field numerik untuk menandai DATA_INCOMPLETE. Validasi: minimum &gt; 0, urgensi 0-4, tersedia &lt;= stok, tidak negatif.</p>
+    </form>
+  </section>
+
+  <section class="panel">
+    <h2>Ranking (VALID saja)</h2>
+    <div class="tableWrap"><table id="tblRanking"><thead></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="panel">
+    <h2>Semua Data</h2>
+    <div class="tableWrap"><table id="tblAll"><thead></thead><tbody></tbody></table></div>
+  </section>
+
+  <footer>
+    <p>Formula: <code>S = 0.50*M1 + 0.50*M2</code>. M1 (COST): stok 50%, rasio stok/min 30%, sisa hari 20%. M2 (URGENCY): defisit 50%, penerima 30%, urgensi level 20%. Simulasi UAS, data fiktif.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
