@@ -1,2 +1,1 @@
-NOT VERIFIED
-Alasan: Demo web statis sudah disiapkan di folder web/ dan docs/, namun belum dipublikasikan ke GitHub Pages karena belum ada persetujuan eksplisit pengguna untuk publikasi public + belum diverifikasi URL tanpa login. Tidak ada URL palsu.
+https://fadhilismailovic.github.io/K10/
